@@ -1,0 +1,9 @@
+print("My name is Poorna")
+print("I am studying in class 11")
+print("College: RV PU college")
+print("I like to reading fictional story books, drawing, & eating")
+print("My interests lie in science")
+print("I dream to become a good doctor")
+print("I want to learn coding")
+
+
